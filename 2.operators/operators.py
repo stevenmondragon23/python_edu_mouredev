@@ -128,3 +128,69 @@ frutas = ["manzana", "pera", "uva"]
 print("pera" in frutas)         # Pertenece: True
 print("naranja" in frutas)      # Pertenece: False
 print("naranja" not in frutas)  # No pertenece: True
+
+
+# ==========================================
+# OPERADORES CON STRINGS (str)
+# ==========================================
+
+# 1. OPERADORES ARITMÉTICOS
+# Permiten concatenar (unir) y repetir cadenas de texto.
+
+nombre = "Steven"
+
+print(nombre + " Mondragon")  # Concatenación: une dos strings.
+print(nombre * 3)             # Repetición: repite el string 3 veces.
+
+
+# 2. OPERADORES DE COMPARACIÓN
+# Comparan cadenas de texto y devuelven True o False.
+# La comparación distingue entre mayúsculas y minúsculas.
+
+print("Python" == "Python")  # Igualdad: True
+print("Python" != "Java")    # Diferencia: True
+print("abc" < "def")         # Orden lexicográfico: True
+
+
+# 3. OPERADORES LÓGICOS
+# Evalúan strings según si tienen contenido (truthy)
+# o están vacíos (falsy).
+# Devuelven uno de los operandos o un valor booleano con not.
+
+print("Hola" and "Python")  # AND: devuelve el segundo string.
+print("" or "Python")       # OR: devuelve el primer valor verdadero.
+print(not "")               # NOT: invierte el valor lógico (True).
+
+
+# 4. OPERADORES DE IDENTIDAD
+# Comprueban si dos variables hacen referencia al mismo objeto,
+# no simplemente si contienen el mismo texto.
+
+a = "Hola"
+b = a
+c = "Hola"
+
+print(a is b)  # True: ambas referencias apuntan al mismo objeto.
+print(a is c)  # No se debe usar para comparar contenido.
+
+
+# 5. OPERADORES DE PERTENENCIA
+# Comprueban si un texto o carácter existe dentro de otro string.
+
+texto = "Aprendiendo Python"
+
+print("Python" in texto)       # True: el texto está presente.
+print("Java" in texto)         # False: el texto no está presente.
+print("Java" not in texto)     # True: el texto no está presente.
+
+
+# 6. OPERADORES BIT A BIT
+# No funcionan directamente con strings.
+# Están diseñados para operar con valores enteros.
+
+a = "Hola"
+b = "Mundo"
+
+# print(a & b)  # TypeError
+# print(a | b)  # TypeError
+# print(a ^ b)  # TypeError

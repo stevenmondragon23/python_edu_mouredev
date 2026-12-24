@@ -16,7 +16,8 @@ print(tuple_two[1])
 tuple_three : tuple = (1, 2, 3) 
 
 try:
-    tuple_three[0] = 10
+    #tuple_three[0] = 10
+    print('Comentado por que dará error')
 except:
     print('Dará un error')
 
@@ -64,7 +65,7 @@ print(tuple_seven)
 my_tuple = (60,)
 print(my_tuple)
 
-del my_tuple
+#del my_tuple  #Dará error pq no existe
 try:
     print(my_tuple)
 except:
